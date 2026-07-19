@@ -1,0 +1,65 @@
+{
+  "name": "Ninja Gaiden - Dragon Sword (Europe) (EnFrDeEsIt)",
+  "system": "nds",
+  "file": "ninja-gaiden-dragon-sword-europe-enfrdeesit.zip",
+  "size": 112031046,
+  "md5": "752a4f3872fea9b1a43f9e4f84987f5c",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "ninja-gaiden-dragon-sword-europe-enfrdeesit.zip.part000",
+      "size": 10485760,
+      "md5": "9ea71e2a1306bfbd6c5bc4da2df2fab2"
+    },
+    {
+      "name": "ninja-gaiden-dragon-sword-europe-enfrdeesit.zip.part001",
+      "size": 10485760,
+      "md5": "4fe096e118f91193aadb3ec8dde77b23"
+    },
+    {
+      "name": "ninja-gaiden-dragon-sword-europe-enfrdeesit.zip.part002",
+      "size": 10485760,
+      "md5": "5870a3b87e6c483700f2b9e3e3290a57"
+    },
+    {
+      "name": "ninja-gaiden-dragon-sword-europe-enfrdeesit.zip.part003",
+      "size": 10485760,
+      "md5": "d2331d3a9bf8b957c56ba0792c68a2ca"
+    },
+    {
+      "name": "ninja-gaiden-dragon-sword-europe-enfrdeesit.zip.part004",
+      "size": 10485760,
+      "md5": "325c2aa0a34bb2f40300c0a20b6a0796"
+    },
+    {
+      "name": "ninja-gaiden-dragon-sword-europe-enfrdeesit.zip.part005",
+      "size": 10485760,
+      "md5": "c0011329e2d92b797cb33c72c94347bd"
+    },
+    {
+      "name": "ninja-gaiden-dragon-sword-europe-enfrdeesit.zip.part006",
+      "size": 10485760,
+      "md5": "613ae408d27ea8fc0393ce96f0174004"
+    },
+    {
+      "name": "ninja-gaiden-dragon-sword-europe-enfrdeesit.zip.part007",
+      "size": 10485760,
+      "md5": "b8415420ca1ad0e0e01daf3189351512"
+    },
+    {
+      "name": "ninja-gaiden-dragon-sword-europe-enfrdeesit.zip.part008",
+      "size": 10485760,
+      "md5": "243ec8fabc8ee40f1d6f6db3c3ce24c9"
+    },
+    {
+      "name": "ninja-gaiden-dragon-sword-europe-enfrdeesit.zip.part009",
+      "size": 10485760,
+      "md5": "2948926c69b4806a612a585089fef166"
+    },
+    {
+      "name": "ninja-gaiden-dragon-sword-europe-enfrdeesit.zip.part010",
+      "size": 7173446,
+      "md5": "551abb8ef7c7e570c579a1167f3fb9cf"
+    }
+  ]
+}

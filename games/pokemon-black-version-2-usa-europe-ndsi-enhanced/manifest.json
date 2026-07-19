@@ -1,0 +1,85 @@
+{
+  "name": "Pokemon - Black Version 2 (USA Europe) (NDSi Enhanced)",
+  "system": "nds",
+  "file": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip",
+  "size": 154068254,
+  "md5": "4bbbf5c0d9cda39d34aed3b5500eaa26",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part000",
+      "size": 10485760,
+      "md5": "c863dee00e42f971b78e828a7a3ffe6a"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part001",
+      "size": 10485760,
+      "md5": "3c019f8ab4103a604f501d654b7d061f"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part002",
+      "size": 10485760,
+      "md5": "e2863430761ecddef6f76f6cd26bd6f7"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part003",
+      "size": 10485760,
+      "md5": "58c9898be997053acb5cdfff5acd990f"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part004",
+      "size": 10485760,
+      "md5": "daadf083fb6778ef1e20a5d16d1f7a46"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part005",
+      "size": 10485760,
+      "md5": "4040909f95e53848121bcc638700db40"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part006",
+      "size": 10485760,
+      "md5": "47efc24772cedde41b5d6095c592bc61"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part007",
+      "size": 10485760,
+      "md5": "51a6ff65a382cbdea004e577653ceca0"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part008",
+      "size": 10485760,
+      "md5": "42b7924bc57d5f541812d6a046b91d95"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part009",
+      "size": 10485760,
+      "md5": "d7b9b929ad2a3fddae0bdf7777656c60"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part010",
+      "size": 10485760,
+      "md5": "d0a698de1dc815c5de8647c2b5911e4a"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part011",
+      "size": 10485760,
+      "md5": "18edf89b4fc8b2598e617ddbddc831d0"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part012",
+      "size": 10485760,
+      "md5": "e69a1a27075643a36c3447e126e93a2a"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part013",
+      "size": 10485760,
+      "md5": "f8488ca8854bddfc32c5991127a824f2"
+    },
+    {
+      "name": "pokemon-black-version-2-usa-europe-ndsi-enhanced.zip.part014",
+      "size": 7267614,
+      "md5": "89346ddcabf2b842441dc5b9b4187f1c"
+    }
+  ]
+}

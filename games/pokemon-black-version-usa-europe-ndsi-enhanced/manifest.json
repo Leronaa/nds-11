@@ -1,0 +1,65 @@
+{
+  "name": "Pokemon - Black Version (USA Europe) (NDSi Enhanced)",
+  "system": "nds",
+  "file": "pokemon-black-version-usa-europe-ndsi-enhanced.zip",
+  "size": 110705538,
+  "md5": "42a696b6964d0fb9d948467ca5662908",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "pokemon-black-version-usa-europe-ndsi-enhanced.zip.part000",
+      "size": 10485760,
+      "md5": "8c78144c7defbe402954b588d93175ed"
+    },
+    {
+      "name": "pokemon-black-version-usa-europe-ndsi-enhanced.zip.part001",
+      "size": 10485760,
+      "md5": "3332520a4429b40367970318b0414b2f"
+    },
+    {
+      "name": "pokemon-black-version-usa-europe-ndsi-enhanced.zip.part002",
+      "size": 10485760,
+      "md5": "f26afbb1ccefa42e6f07b2ca99e7f4ea"
+    },
+    {
+      "name": "pokemon-black-version-usa-europe-ndsi-enhanced.zip.part003",
+      "size": 10485760,
+      "md5": "67caf622d8cb20ded5effc01caffae12"
+    },
+    {
+      "name": "pokemon-black-version-usa-europe-ndsi-enhanced.zip.part004",
+      "size": 10485760,
+      "md5": "7bf23c8529c3d07fdf0c735755e9430b"
+    },
+    {
+      "name": "pokemon-black-version-usa-europe-ndsi-enhanced.zip.part005",
+      "size": 10485760,
+      "md5": "81a2b74be73015229e377656baa97f30"
+    },
+    {
+      "name": "pokemon-black-version-usa-europe-ndsi-enhanced.zip.part006",
+      "size": 10485760,
+      "md5": "62f22a5208450445ff875d046e8b3884"
+    },
+    {
+      "name": "pokemon-black-version-usa-europe-ndsi-enhanced.zip.part007",
+      "size": 10485760,
+      "md5": "2769e07944c18cbf526bfdc751fcea75"
+    },
+    {
+      "name": "pokemon-black-version-usa-europe-ndsi-enhanced.zip.part008",
+      "size": 10485760,
+      "md5": "6f5b14121c64e992bc3a6f1db46f0d1a"
+    },
+    {
+      "name": "pokemon-black-version-usa-europe-ndsi-enhanced.zip.part009",
+      "size": 10485760,
+      "md5": "9ae1bbb24b3f8acf51ad367210a8c8ba"
+    },
+    {
+      "name": "pokemon-black-version-usa-europe-ndsi-enhanced.zip.part010",
+      "size": 5847938,
+      "md5": "a165b7810dbbc451e1ee41f46dc76285"
+    }
+  ]
+}
